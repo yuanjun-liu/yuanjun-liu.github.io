@@ -22,6 +22,8 @@
 
 - Chaowei He, <b>Yuanjun Liu</b>, Qingzhi Ma, Shenyuan Ren, Xizhao Luo, Lei Zhao, An Liu. Forgetting by Pruning: Data Deletion in Join Cardinality Estimation. AAAI 2026, 40(26), 21602–21609. <a href="https://arxiv.org/abs/2511.20293">paper</a>, <a href="https://github.com/heriec/CEP">code</a>.
 
+- ZhongDong Li, Weijie Shi, Yue Cui, Haolun Ma, <b>Yuanjun Liu</b>, Jiawei Li, An Liu, Jia Zhu, Jiajie Xu. ReTRE: Benchmarking LLM Transfer Robustness with Structure-Preserving Variants.  ACL (1) 2026: 44257-44268. <a href="https://aclanthology.org/2026.acl-long.2048/">paper</a>.
+
 ## 2025
 
 - <b>Yuanjun Liu</b>, Guanfeng Liu, Qingzhi Ma, Zhixu Li, Lei Zhao, An Liu. GPE: Global Position Embedding for Trajectory Similarity Computation. KDD 2025: 1927-1938. <a href="https://doi.org/10.1145/3711896.3736986">paper</a>, <a href="https://github.com/yuanjun-liu/GPE">code</a>.
