@@ -18,7 +18,7 @@
 
 ## 2027
 
-- Mengqi_Li, <b>Yuanjun Liu</b>, Guanfeng Liu, Wei Chen, Lei Zhao, An Liu. Path-Consistent Collaborative Guidance for Generative Recommendation. AAAI 2027.
+- Mengqi Li, <b>Yuanjun Liu</b>, Guanfeng Liu, Wei Chen, Lei Zhao, An Liu. Path-Consistent Collaborative Guidance for Generative Recommendation. AAAI 2027.
 
 ## 2026
 
