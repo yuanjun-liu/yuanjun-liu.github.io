@@ -16,6 +16,10 @@
 
 # Publications
 
+## 2027
+
+- Mengqi_Li, <b>Yuanjun Liu</b>, Guanfeng Liu, Wei Chen, Lei Zhao, An Liu. Path-Consistent Collaborative Guidance for Generative Recommendation. AAAI 2027.
+
 ## 2026
 
 - <b>Yuanjun Liu</b>, Jiaxing Shen, Weiqi Wang, Jingwen Li, Jiajie Xu, Lei Zhao, Haoran Xie, An Liu. Machine Unlearning on Trajectory Data: An Experimental Analysis. KDD 2026. <a href="https://doi.org/10.1145/3770855.3817450">paper</a>, <a href="https://github.com/yuanjun-liu/TrajMU">code</a>.
