@@ -19,7 +19,7 @@
 ## 2027
 
 - Mengqi Li, <b>Yuanjun Liu</b>, Guanfeng Liu, Wei Chen, Lei Zhao, An Liu. Path-Consistent Collaborative Guidance for Generative Recommendation. AAAI 2027.
-- Yifei Shen, <b>Yuanjun Liu</b>, Chengzu Dong, Shantanu Pal, Yu Yang & Jiaxing Shen. Data sparsity in pervasive computing and human–machine interaction: a survey of sources, structures, and remedies. CCF Trans. Pervasive Comp. Interact, 2026: 2524-5228. <a href="https://doi.org/10.1007/s42486-026-00277-5">paper</a>.
+- Yifei Shen, <b>Yuanjun Liu</b>, Chengzu Dong, Shantanu Pal, Yu Yang, Jiaxing Shen. Data sparsity in pervasive computing and human–machine interaction: a survey of sources, structures, and remedies. CCF Trans. Pervasive Comp. Interact, 2026: 2524-5228. <a href="https://doi.org/10.1007/s42486-026-00277-5">paper</a>.
 
 ## 2026
 
